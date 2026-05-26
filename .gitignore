@@ -1,0 +1,7 @@
+venv/ 
+__pycache__/ 
+*.pyc 
+scout_output.json 
+analyst_output.json 
+economist_output.json 
+launch.bat 
